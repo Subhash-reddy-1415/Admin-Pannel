@@ -1,0 +1,51 @@
+/* Design tokens from the Admin web frontend documentation (proposed theme: deep maroon + gold). */
+:root {
+  --primary: #8e1b4b;
+  --primary-foreground: #ffffff;
+  --background: #faf7f8;
+  --card: #ffffff;
+  --border: #e8dfe3;
+  --foreground: #1f1a1d;
+  --muted-foreground: #655a60;
+  --success: #1b7346;
+  --warning: #8a5200;
+  --destructive: #b42318;
+  --info: #175cd3;
+  --premium: #8a6100;
+  color-scheme: light;
+}
+
+/* Follows the system setting unless the person picked a mode manually */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --primary: #f28bb5;
+    --primary-foreground: #2b0a18;
+    --background: #161215;
+    --card: #221c20;
+    --border: #3a3136;
+    --foreground: #f5eef1;
+    --muted-foreground: #bbaeb5;
+    --success: #6fd19b;
+    --warning: #f2b95c;
+    --destructive: #ff8f85;
+    --info: #8ab4ff;
+    --premium: #e5be5a;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --primary: #f28bb5;
+  --primary-foreground: #2b0a18;
+  --background: #161215;
+  --card: #221c20;
+  --border: #3a3136;
+  --foreground: #f5eef1;
+  --muted-foreground: #bbaeb5;
+  --success: #6fd19b;
+  --warning: #f2b95c;
+  --destructive: #ff8f85;
+  --info: #8ab4ff;
+  --premium: #e5be5a;
+  color-scheme: dark;
+}
