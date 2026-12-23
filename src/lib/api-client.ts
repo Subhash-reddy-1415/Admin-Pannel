@@ -7,8 +7,11 @@
 const BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? ''
 // Demo (sample-data) mode is on while developing, so screens can be built before the backend exists.
 // Set VITE_USE_MOCK=false to talk to the real backend. It is always off in production builds.
-export const USE_MOCK = import.meta.env.DEV && import.meta.env.VITE_USE_MOCK !== 'false'
-
+// export const USE_MOCK = import.meta.env.DEV && import.meta.env.VITE_USE_MOCK !== 'false'
+export const USE_MOCK =
+  import.meta.env.VITE_USE_MOCK === 'true' ||
+  (import.meta.env.DEV && import.meta.env.VITE_USE_MOCK !== 'false')
+  
 export class ApiError extends Error {
   constructor(
     public status: number,
